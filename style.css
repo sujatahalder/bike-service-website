@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Barlow', sans-serif;
+    color: #333;
+    font-weight: 700;
+}
+.banner-image {
+            height: 800px;
+            overflow: hidden;
+            position: relative;
+            
+        }
+.banner-image img {
+            height: 100%;
+            object-fit: cover;
+}
+.mybtn{
+    border-radius: none !important;
+}
+.mycaption {
+    top: 50%;   
+    transform: translateY(-50%);
+}
+
+.card-box:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transform: translateY(5px); 
+    transition: all 0.3s ease;
+    transition: box-shadow 0.3s ease-in-out;
+    transition: scale(1.05);
+}   
+.social-btn:hover {
+    background-color: #007bff !important;
+    color: #fff !important;
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.04);
+    box-shadow: #333 0px 4px 8px;
+
+}
+.card { height: 100%; }
+.mymenu{
+    
+    font-size: 18px;
+    text-transform: uppercase;
+
+}
+.mymenu .nav-link:hover {
+    color: #007bff !important;
+}
+.mymenu :active {
+    color: #0056b3 !important;
+}
+        
